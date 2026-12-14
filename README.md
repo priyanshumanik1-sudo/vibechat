@@ -98,3 +98,15 @@ Configure the required environment variables before running the application.
 Priyanshu Manik
 
 GitHub: https://github.com/priyanshumanik1-sudo
+
+
+## Application Screenshots
+
+### Login Page
+![Login Page](login.png.png)
+
+### Chat Interface
+![Chat Interface](chat.png.png)
+
+### Theme Customization
+![Theme Customization](themes.png.png)
